@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">debuggerx01&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 835, Total Commits  : 1526, Total PRs: 45, Total Issues: 26, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 835, Total Commits  : 1527, Total PRs: 45, Total Issues: 26, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 85.9999900192285;
+        stroke-dashoffset: 85.9899116145953;
       }
     }
   
